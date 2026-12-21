@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anchor Fitness | Creativity &amp; Tools</title>
+  <link rel="icon" href="favicon.svg">
+  <!-- Google fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <!-- Site header and navigation -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <img src="images/logo.jpg" alt="Anchor Fitness logo" class="brand-logo-img">
+        <div class="brand-text">
+          <h1>Anchor Fitness</h1>
+          <p class="tagline">Motivation. Strength. Results.</p>
+        </div>
+      </a>
+
+      <nav class="site-nav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">About Us</a></li>
+          <li><a href="register.html" class="nav-link">Register</a></li>
+          <li><a href="creativity.html" class="nav-link active">Creativity</a></li>
+          <li><a href="register.html" class="nav-link nav-cta">Join Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Heading -->
+    <section class="card page-intro">
+      <h2 class="text-center">Gym Images &amp; Workout of the Day</h2>
+      <p>Cycle through our training zones, filter exercises by focus area to generate your personal Workout of the Day, and click any date on the calendar below to inspect scheduled classes.</p>
+    </section>
+
+<!-- Image Carousel and Workout of the Day -->
+    <section id="slideshow" class="two-col-grid">
+      <div class="card slide-frame">
+        <img id="carousel-img" src="images/gym.avif" alt="Iron Peak Fitness training floor" class="carousel-image">
+        <p id="carousel-caption" class="carousel-caption">Slide 1 of 3</p>
+        <div class="carousel-controls">
+          <button type="button" id="prev-slide-btn" class="btn btn-secondary">Previous Slide</button>
+          <button type="button" id="next-slide-btn" class="btn btn-primary">Next Slide</button>
+        </div>
+      </div>
+
+      <div class="card workout-panel">
+        <h3>Workout of the Day</h3>
+        <div id="current-workout" class="workout-display">
+          Press &ldquo;Generate Workout&rdquo; to load today&rsquo;s session.
+        </div>
+
+        <div class="form-group">
+          <label for="exercise-filter">Filter Exercises</label>
+          <select id="exercise-filter">
+            <option value="all">All Categories</option>
+            <option value="strength">Strength</option>
+            <option value="cardio">Cardio &amp; HIIT</option>
+            <option value="mobility">Mobility</option>
+          </select>
+        </div>
+
+        <div class="button-stack">
+          <button type="button" id="generate-workout-btn" class="btn btn-primary">Generate Workout</button>
+          <button type="button" id="clear-workout-btn" class="btn btn-secondary">Clear Workout</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive calendar -->
+    <section class="card">
+      <h2>December 2026</h2>
+      <p>Select any highlighted day to view scheduled gym events and classes.</p>
+      <div id="calendar-grid" class="calendar-grid" role="region" aria-label="December Class Calendar"></div>
+      <div id="calendar-details" class="calendar-details">
+        Click a date above to see that day&rsquo;s class schedule.
+      </div>
+    </section>
+  </main>
+
+  <!-- footer and credits-->
+  <footer class="site-footer">
+    <p class="credits"> Gym photo by
+    <a href="https://unsplash.com/photos/a-large-gym-with-a-lot-of-machines-w7jYaN7GqyA"
+      target="_blank" rel="noopener">Rick Barret</a>
+  on Unsplash (Unsplash License).</p>
+    <p class="credits"> Gym photo by
+    <a href="https://unsplash.com/photos/treadmills-in-gym-with-wolf-poster-uDZyYW2pLZs"
+      target="_blank" rel="noopener">Aadesh Padave</a>
+  on Unsplash (Unsplash License).</p>
+  <p class="credits"> Gym Floor photo by
+    <a href="https://unsplash.com/photos/gym-equipment-inside-room-20jX9b35r_M"
+      target="_blank" rel="noopener">Risen Wang</a>
+  on Unsplash (Unsplash License).</p>
+    <p>&copy; 2026 Anchor Fitness. All rights reserved.</p>
+  </footer>
+</body>
+</html>

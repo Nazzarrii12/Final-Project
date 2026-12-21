@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anchor Fitness | Membership Registration</title>
+  <link rel="icon" href="favicon.svg">
+  <!-- Google fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <!-- Site header and nav -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <img src="images/logo.jpg" alt="Anchor Fitness logo" class="brand-logo-img">
+        <div class="brand-text">
+          <h1>Anchor Fitness</h1>
+          <p class="tagline">Motivation. Strength. Results.</p>
+        </div>
+      </a>
+
+      <nav class="site-nav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">About Us</a></li>
+          <li><a href="register.html" class="nav-link active">Register</a></li>
+          <li><a href="creativity.html" class="nav-link">Creativity</a></li>
+          <li><a href="register.html" class="nav-link nav-cta">Join Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Facility image and Membership Plans -->
+    <section class="two-col-grid">
+      <figure class="card facility-figure">
+            <img src="images/gym-floor.jpg" alt="Modern strength and conditioning floor" class="facility-img">
+            <figcaption>Train on commercial racks, turf lanes, and cardio equipment.</figcaption>
+      </figure>
+
+      <div class="card">
+        <h2>Membership Plans &amp; Policies</h2>
+        <table class="data-table">
+          <caption>Compare Monthly Options</caption>
+          <thead>
+            <tr>
+              <th scope="col">Plan</th>
+              <th scope="col">Monthly Price</th>
+              <th scope="col">Included</th>
+              <th scope="col">Cancellation</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Basic</th>
+              <td>$39/mo</td>
+              <td>Open gym access</td>
+              <td>30 days&rsquo; notice</td>
+            </tr>
+            <tr>
+              <th scope="row">Student</th>
+              <td>$29/mo</td>
+              <td>Open gym + valid student ID</td>
+              <td>Month-to-month</td>
+            </tr>
+            <tr>
+              <th scope="row">Premium</th>
+              <td>$69/mo</td>
+              <td>Open gym, classes &amp; sauna</td>
+              <td>30 days&rsquo; notice</td>
+            </tr>
+            <tr>
+              <th scope="row">Family</th>
+              <td>$99/mo</td>
+              <td>Up to 4 household members</td>
+              <td>30 days&rsquo; notice</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Membership orm -->
+    <section class="card">
+      <h2>Membership Registration</h2>
+      <p>Don't hesitate! Join <strong>Anchor Fitness </strong> now.</p>
+
+      <div id="form-errors" class="form-message error-box" role="alert" hidden></div>
+      <div id="form-success" class="form-message success-box" role="status" hidden></div>
+
+      <form id="registration-form" novalidate>
+        <div class="two-col-grid">
+          <!-- Personal Information -->
+          <fieldset class="form-fieldset">
+            <legend>Personal Information</legend>
+
+            <div class="form-group">
+              <label for="full-name">Full Name</label>
+              <input type="text" id="full-name" name="fullName" placeholder="Your name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="example@example.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="555-123-4567" required>
+            </div>
+
+            <div class="form-group">
+              <label for="age">Age (16&ndash;99)</label>
+              <input type="number" id="age" name="age" min="16" max="99" placeholder="Your age" required>
+            </div>
+          </fieldset>
+
+          <!--  Membership Details -->
+          <fieldset class="form-fieldset">
+            <legend>Membership Details</legend>
+
+            <div class="form-group">
+              <label for="membership-type">Membership Type</label>
+              <select id="membership-type" name="membershipType" required>
+                <option value="">-- Select a Plan --</option>
+                <option value="basic">Basic ($39/mo)</option>
+                <option value="student">Student ($29/mo)</option>
+                <option value="premium">Premium ($69/mo)</option>
+                <option value="family">Family ($99/mo)</option>
+              </select>
+              <p id="plan-price-note" class="helper-text"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="start-date">Preferred Start Date</label>
+              <input type="date" id="start-date" name="startDate" required>
+            </div>
+
+            <div class="form-group">
+              <label for="fitness-goals">Fitness Goals (min. 10 characters)</label>
+              <textarea id="fitness-goals" name="fitnessGoals" rows="3" placeholder="List your goals here:" required></textarea>
+            </div>
+
+            <div class="form-group">
+              <span class="radio-label-heading">Preferred Workout Time</span>
+              <div class="radio-group">
+                <label class="inline-label"><input type="radio" name="workoutTime" value="morning"> Morning</label>
+                <label class="inline-label"><input type="radio" name="workoutTime" value="afternoon"> Afternoon</label>
+                <label class="inline-label"><input type="radio" name="workoutTime" value="evening"> Evening</label>
+              </div>
+            </div>
+          </fieldset>
+        </div>
+
+        <div class="form-footer-actions">
+          <label class="inline-label checkbox-label" for="terms">
+            <input type="checkbox" id="terms" name="terms" required>
+            I agree to the membership Terms &amp; Conditions.
+          </label>
+          <button type="submit" class="btn btn-primary">Join Now</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <!-- footer and credits -->
+  <footer class="site-footer">
+    <p class="credits"> Gym Floor photo by
+    <a href="https://unsplash.com/photos/gym-equipment-inside-room-20jX9b35r_M"
+      target="_blank" rel="noopener">Risen Wang</a>
+  on Unsplash (Unsplash License).</p>
+    <p>&copy; 2026 Anchor Fitness. All rights reserved.</p>
+  </footer>
+</body>
+</html>
